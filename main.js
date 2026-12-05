@@ -184,10 +184,14 @@ const Sound = (() => {
     fx[name] && fx[name]();
   }
   // BGM: plays once and lasts exactly as long as the loader video. Browsers may block sound until the first tap.
+  let wantBgm = false;
   function startBgm() {
     if (bgmStarted) return Promise.resolve();
+    wantBgm = true;
     return bgm.play().then(() => { bgmStarted = true; });
   }
+  // phones only allow sound on "finger up" / click / key — if the first try was blocked, try again on the next one
+  const retryBgm = () => { if (wantBgm && !bgmStarted && !loaderDone) bgm.play().then(() => { bgmStarted = true; }).catch(() => {}); };
   // fade the music out with the loader (used when the visitor taps in early)
   function fadeBgm(sec) { if (bgm.paused) return; gsap.to(bgm, { volume: 0, duration: sec, ease: 'power1.in', onComplete: () => bgm.pause() }); }
   function unlock() { ensure(); }
@@ -195,6 +199,7 @@ const Sound = (() => {
   const markLoaderDone = () => { loaderDone = true; };
   // first user gesture anywhere unlocks audio (and starts the BGM if autoplay was blocked)
   ['pointerdown', 'mousedown', 'click', 'keydown', 'touchstart', 'touchend'].forEach(ev => window.addEventListener(ev, unlock, { passive: true, capture: true }));
+  ['touchend', 'click', 'keydown'].forEach(ev => window.addEventListener(ev, retryBgm, { passive: true, capture: true }));
   return { play, startBgm, unlock, fadeBgm, markLoaderDone, bgm };
 })();
 
@@ -371,8 +376,12 @@ function startIntro() {
   });
   gsap.delayedCall(16, finishLoader); // safety net if the video stalls
 }
+// on phones the button says TAP instead of CLICK
+if (matchMedia('(hover: none)').matches) { const b = document.querySelector('.loader__enter-btn'); if (b) b.firstChild.nodeValue = 'TAP TO ENTER '; }
 function openGate() { gate = true; loaderEl.classList.add('is-gate'); }
+let lastTap = 0;
 function onLoaderTap() {
+  const now = performance.now(); if (now - lastTap < 450) return; lastTap = now; // one tap = one action
   Sound.unlock();
   if (gate) {
     gate = false; loaderEl.classList.remove('is-gate');
@@ -383,7 +392,8 @@ function onLoaderTap() {
   }
   if (introStarted) finishLoader();
 }
-loaderEl.addEventListener('pointerdown', onLoaderTap);
+loaderEl.addEventListener('mousedown', onLoaderTap);
+loaderEl.addEventListener('touchend', e => { e.preventDefault(); onLoaderTap(); }, { passive: false });
 window.addEventListener('keydown', e => { if (!finished && (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape')) onLoaderTap(); });
 Sound.startBgm().then(startIntro).catch(openGate);
 setTimeout(() => { if (!introStarted && !gate) openGate(); }, 3000);

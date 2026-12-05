@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mohammed Seeni Musharaf — Founding Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@200..900&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css?v=34" />
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader">
+  <video class="loader__video" src="img/loader.mp4" poster="img/loader-poster.jpg" muted playsinline preload="auto"></video>
+  <div class="loader__shade"></div>
+  <!-- text loader: outlined MSM fills with lime as the video plays; at the end the letters
+       become a see-through hole onto the hero and the panel zooms through them -->
+  <svg class="loader__svg" aria-label="MSM loading">
+    <defs>
+      <mask id="lm-hole" maskUnits="userSpaceOnUse"><rect class="lm-full" fill="#fff"/><text class="lm-t" fill="#000">MSM</text></mask>
+      <clipPath id="lm-clip"><rect class="lm-fillrect" x="0" y="0" width="0" height="0"/></clipPath>
+    </defs>
+    <g class="lm-panel"><rect class="lm-full" fill="#282c20" mask="url(#lm-hole)"/></g>
+    <g class="lm-text">
+      <text class="lm-t lm-outline">MS<tspan class="lm-m3">M</tspan></text>
+      <text class="lm-t lm-fill" clip-path="url(#lm-clip)">MS<tspan class="lm-m3">M</tspan></text>
+    </g>
+  </svg>
+  <div class="loader__enter" aria-hidden="true"><span class="loader__enter-btn">CLICK TO ENTER <b>↗</b></span><small>BEST WITH SOUND ON ♪</small></div>
+  <div class="loader__name">MOHAMMED SEENI MUSHARAF</div>
+</div>
+
+<!-- ============ CURSOR ============ -->
+<div class="cursor"><span class="cursor__label">Drag</span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <a href="#hero" class="brand">
+    <span class="brand__top serif">SEENI</span>
+    <span class="brand__bot">MUSHARAF</span>
+  </a>
+  <a href="#hero" class="monogram"><svg viewBox="0 0 60 40"><text x="30" y="31" text-anchor="middle" font-family="Mona Sans,Arial" font-weight="900" font-size="30" letter-spacing="-2" fill="currentColor">MS</text></svg></a>
+  <div class="header__right">
+    <a href="#contact" class="btn-lime magnetic"><svg viewBox="0 0 16 16" width="12"><path d="M2 4h12v8H2z M2 4l6 5 6-5" stroke="currentColor" fill="none" stroke-width="1.5"/></svg>LET'S TALK</a>
+    <button class="menu-btn magnetic" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ MENU OVERLAY ============ -->
+<nav class="menu">
+  <div class="menu__bg"></div>
+  <div class="menu__inner">
+    <ul class="menu__links">
+      <li><a href="#hero"><span>HOME</span></a></li>
+      <li><a href="#about"><span>ABOUT</span></a></li>
+      <li><a href="#experience"><span>EXPERIENCE</span></a></li>
+      <li><a href="#skills"><span>SKILLS</span></a></li>
+      <li><a href="#projects"><span>PROJECTS</span></a></li>
+      <li><a href="#work"><span>WEBSITES</span></a></li>
+      <li><a href="#contact"><span>CONTACT</span></a></li>
+    </ul>
+    <div class="menu__side">
+      <p class="mini">CURRENTLY</p>
+      <p class="menu__race serif">Founding Engineer at <em>ThisAI</em></p>
+      <p class="mini">FOLLOW ON</p>
+      <p class="menu__socials"><a href="https://github.com/musharafthisai" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/search/results/all/?keywords=Mohammed%20Seeni%20Musharaf" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/batsy_musharaf/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ INTRO (pinned: hero zooms into a card, rows slide, signature draws) ============ -->
+<div class="intro">
+  <svg class="topo topo--dark" aria-hidden="true"></svg>
+  <div class="intro__msg mini">MESSAGE FROM MUSHARAF</div>
+  <div class="intro__rows" aria-hidden="true">
+    <div class="intro__row intro__row--a serif">Code that ships, products that scale, automation that works while you sleep. Code that ships, products that scale, automation that works while you sleep.</div>
+    <div class="intro__row intro__row--b">FOUNDING ENGINEER · FULL-STACK · AI &amp; AUTOMATION · FOUNDING ENGINEER · FULL-STACK · AI &amp; AUTOMATION ·</div>
+  </div>
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <svg class="topo topo--light" aria-hidden="true"></svg>
+  <div class="hero__title">
+    <h1 class="hero__name">
+      <span class="line line--sm serif split-chars">Mohammed Seeni</span>
+      <span class="line split-chars">MUSHARAF</span>
+    </h1>
+  </div>
+  <div class="hero__stage">
+    <div class="hero__face"></div>
+    <div class="hero__helmet"></div>
+  </div>
+  <div class="hero__meta">
+    <p>FOUNDING ENGINEER <i>|</i> FULL-STACK DEVELOPER <i>|</i> AI &amp; AUTOMATION DEVELOPER</p>
+  </div>
+  <div class="scroll-hint"><span>SCROLL</span><i></i></div>
+</section>
+  <svg class="intro__sig" viewBox="0 0 600 400" aria-hidden="true">
+    <path d="M300 30 L215 360 M228 300 C250 200 270 170 262 260 C256 320 300 220 318 170 C330 140 318 250 300 300 C340 200 360 150 352 230 C348 280 370 260 400 210 C430 160 470 90 440 70 C400 50 330 150 280 230 C250 280 150 300 60 300 C10 300 60 260 160 240 C280 215 430 215 540 225 M120 360 C260 300 400 250 560 205 M470 140 L500 80 M455 115 L520 118" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="intro__badge">
+    <svg viewBox="0 0 60 40"><path d="M30 34c-10 0-18-8-18-20M30 34c10 0 18-8 18-20" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="30" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    <span class="mini">BUILDING SINCE 2000</span>
+  </div>
+</div>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto">
+  <svg class="topo topo--dark" aria-hidden="true"></svg>
+  <div class="laurel">
+    <svg viewBox="0 0 60 40"><path d="M30 34c-10 0-18-8-18-20M30 34c10 0 18-8 18-20" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="30" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    <span class="mini">BUILDING SINCE 2000</span>
+  </div>
+  <h2 class="manifesto__text">
+    I build <span class="hl serif">intelligent</span> digital products and scalable software solutions using modern technologies and <span class="hl serif">AI</span>. Passionate about full-stack development, SaaS, and <span class="hl serif">automation</span>, I transform ideas into <span class="hl serif">impactful</span> digital experiences.
+  </h2>
+</section>
+
+<!-- ============ HORIZONTAL GALLERY ============ -->
+<section class="hz" id="gallery">
+  <svg class="topo topo--grey" aria-hidden="true"></svg>
+  <div class="hz__track">
+    <figure class="hz__item hz__item--icon" style="--h:40vh;--y:-12vh"><div class="icon"><img src="img/icons/react.png" alt="React" loading="lazy"></div><figcaption>REACT</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:32vh;--y:16vh"><div class="icon"><img src="img/icons/javascript.png" alt="JavaScript" loading="lazy"></div><figcaption>JAVASCRIPT</figcaption></figure>
+    <blockquote class="hz__quote serif">“Every great product starts with a single line of code — and a problem worth solving.”</blockquote>
+    <figure class="hz__item hz__item--icon" style="--h:34vh;--y:-8vh"><div class="icon"><img src="img/icons/html5.png" alt="HTML5" loading="lazy"></div><figcaption>HTML5</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:30vh;--y:18vh"><div class="icon"><img src="img/icons/figma.png" alt="Figma" loading="lazy"></div><figcaption>FIGMA</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:38vh;--y:-14vh"><div class="icon"><img src="img/icons/whatsapp.png" alt="WhatsApp API" loading="lazy"></div><figcaption>WHATSAPP API</figcaption></figure>
+    <div class="hz__big">28</div>
+    <figure class="hz__item hz__item--icon" style="--h:42vh;--y:-6vh"><div class="icon"><img src="img/icons/claude.png" alt="Claude AI" loading="lazy"></div><figcaption>CLAUDE AI</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:36vh;--y:14vh"><div class="icon"><img src="img/icons/google.png" alt="Google" loading="lazy"></div><figcaption>GOOGLE</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:40vh;--y:-10vh"><div class="icon"><img src="img/icons/meta.png" alt="Meta" loading="lazy"></div><figcaption>META</figcaption></figure>
+    <blockquote class="hz__quote serif">“I turn complex problems into simple, automated solutions that keep working while you sleep.”</blockquote>
+    <figure class="hz__item hz__item--icon" style="--h:32vh;--y:16vh"><div class="icon"><img src="img/icons/instagram.png" alt="Instagram" loading="lazy"></div><figcaption>INSTAGRAM</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:34vh;--y:-12vh"><div class="icon"><img src="img/icons/facebook.png" alt="Facebook" loading="lazy"></div><figcaption>FACEBOOK</figcaption></figure>
+    <figure class="hz__item hz__item--icon" style="--h:36vh;--y:12vh"><div class="icon"><img src="img/icons/linkedin.png" alt="LinkedIn" loading="lazy"></div><figcaption>LINKEDIN</figcaption></figure>
+  </div>
+  <div class="hz__progress"><i></i></div>
+</section>
+
+<!-- ============ ABOUT (on code / off code) ============ -->
+<section class="otot" id="about">
+  <svg class="topo topo--light" aria-hidden="true"></svg>
+  <div class="otot__img otot__img--l"><div class="vibe"><img src="img/vibe.png" alt="Mohammed Seeni Musharaf — Vibe Coder" draggable="false"></div></div>
+  <div class="otot__img otot__img--r"><div class="profile"></div></div>
+  <div class="otot__wrap">
+    <p class="mini otot__kicker">01 / ABOUT ME</p>
+    <p class="otot__about">A technology-driven developer with about two years of hands-on experience in software development, digital product engineering and business technology. My MBA and BBA background helps me connect technical work with business needs, customers and people.</p>
+    <div class="otot__cols">
+      <a href="#skills" class="otot__col">
+        <h3><span class="serif">ON</span><span>CODE</span></h3>
+        <p>Full-stack apps, AI &amp; LLM integration, SaaS, WhatsApp &amp; Meta platforms, DevOps and deployment.</p>
+        <span class="arrow-btn">↗</span>
+      </a>
+      <a href="#education" class="otot__col">
+        <h3><span class="serif">OFF</span><span>CODE</span></h3>
+        <p>MBA in HR + BBA — product thinking, client management, CRM, marketing and market research.</p>
+        <span class="arrow-btn">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="exp" id="experience">
+  <svg class="topo topo--dark" aria-hidden="true"></svg>
+  <div class="sec-head">
+    <h2><span class="split-chars">EXPERIENCE</span><span class="serif lime split-chars">Founding Engineer</span></h2>
+    <p class="sec-head__p">Full-Stack Developer at <b>ThisAI Technologies Pvt. Ltd.</b>, currently working on <a class="exp__link" href="https://7digit.in/" target="_blank" rel="noopener">7digit.in ↗</a> · about 2 years. Digital products, web applications, business platforms and AI-powered solutions — from requirements to deployment.</p>
+  </div>
+  <div class="stack">
+    <article class="scard scard--1"><div class="scard__top"><span class="scard__n">1</span><span class="scard__tag">FULL-STACK</span></div><h3 class="scard__t">FULL-STACK APPLICATIONS</h3><p class="scard__p">Develop full-stack web applications, responsive interfaces, backend services and database-driven features.</p><span class="scard__big">1</span></article>
+    <article class="scard scard--2"><div class="scard__top"><span class="scard__n">2</span><span class="scard__tag">SAAS · CRM</span></div><h3 class="scard__t">SAAS &amp; CRM PLATFORMS</h3><p class="scard__p">Build SaaS platforms, CRM workflows, REST APIs and business applications.</p><span class="scard__big">2</span></article>
+    <article class="scard scard--3"><div class="scard__top"><span class="scard__n">3</span><span class="scard__tag">AI · LLM</span></div><h3 class="scard__t">AI &amp; LLM INTEGRATION</h3><p class="scard__p">Integrate AI models, LLM APIs, chatbots and third-party services.</p><span class="scard__big">3</span></article>
+    <article class="scard scard--4"><div class="scard__top"><span class="scard__n">4</span><span class="scard__tag">META · WHATSAPP</span></div><h3 class="scard__t">WHATSAPP API AUTOMATION</h3><p class="scard__p">Work with Meta developer tools, WhatsApp Business Platform, Cloud API, Graph API and webhooks.</p><span class="scard__big">4</span></article>
+    <article class="scard scard--5"><div class="scard__top"><span class="scard__n">5</span><span class="scard__tag">DEVOPS</span></div><h3 class="scard__t">DEVOPS &amp; DEPLOYMENT</h3><p class="scard__p">Deploy and troubleshoot apps on Linux / Ubuntu VPS and work with Docker workflows.</p><span class="scard__big">5</span></article>
+    <article class="scard scard--6"><div class="scard__top"><span class="scard__n">6</span><span class="scard__tag">PRODUCT · SEO</span></div><h3 class="scard__t">PRODUCT &amp; CLIENT DELIVERY</h3><p class="scard__p">Support product planning, client requirements, SEO and business–technical coordination.</p><span class="scard__big">6</span></article>
+  </div>
+  <div class="method">
+    <p class="mini">MY APPROACH</p>
+    <div class="method__rows" aria-label="Discover, Design, Build, Deploy and improve">
+      <div class="method__row method__row--a serif">Discover <i>→</i> Design <i>→</i> Build <i>→</i> Deploy &amp; improve <i>→</i> Discover <i>→</i> Design <i>→</i> Build <i>→</i> Deploy &amp; improve <i>→</i> Discover <i>→</i> Design <i>→</i> Build <i>→</i> Deploy &amp; improve <i>→</i> </div>
+      <div class="method__row method__row--b">UNDERSTAND GOALS · PLAN THE ARCHITECTURE · DEVELOP &amp; INTEGRATE · TEST, RELEASE &amp; OPTIMISE · UNDERSTAND GOALS · PLAN THE ARCHITECTURE · DEVELOP &amp; INTEGRATE · TEST, RELEASE &amp; OPTIMISE · UNDERSTAND GOALS · PLAN THE ARCHITECTURE · DEVELOP &amp; INTEGRATE · TEST, RELEASE &amp; OPTIMISE · </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="skills" id="skills">
+  <div class="sec-head">
+    <h2><span class="split-chars">SKILLS</span><span class="serif split-chars">&amp; Stack</span></h2>
+    <p class="sec-head__p">Engineering, AI-native development and search visibility — the tools I use to take ideas from a blank screen to production.</p>
+  </div>
+  <div class="sk-car">
+    <div class="sk-car__viewport" tabindex="0" aria-label="Skills carousel">
+    <div class="skills__grid sk-car__track">
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">01</span><span class="skcard__count">7 skills</span></div><h4>Frontend</h4><p><i>HTML5</i><i>CSS3</i><i>JavaScript</i><i>TypeScript</i><i>React.js</i><i>Next.js</i><i>Tailwind CSS</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">02</span><span class="skcard__count">5 skills</span></div><h4>Backend &amp; APIs</h4><p><i>Node.js</i><i>Express.js</i><i>PHP</i><i>REST APIs</i><i>API Integration</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">03</span><span class="skcard__count">4 skills</span></div><h4>Databases</h4><p><i>MySQL</i><i>PostgreSQL</i><i>SQLite</i><i>Firebase</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">04</span><span class="skcard__count">8 skills</span></div><h4>DevOps &amp; Deployment</h4><p><i>Linux</i><i>Ubuntu VPS</i><i>Docker</i><i>Docker Compose</i><i>Redis</i><i>Git &amp; GitHub</i><i>Vercel</i><i>Production Troubleshooting</i></p></article>
+      <article class="skcard skcard--lime"><div class="skcard__top"><span class="skcard__n">05</span><span class="skcard__count">6 skills</span></div><h4>Meta &amp; WhatsApp</h4><p><i>Meta for Developers</i><i>WhatsApp Business Platform</i><i>WhatsApp Cloud API</i><i>Graph API</i><i>Webhooks</i><i>App Permissions</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">06</span><span class="skcard__count">2 skills</span></div><h4>Mobile</h4><p><i>React Native</i><i>Expo</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">07</span><span class="skcard__count">5 skills</span></div><h4>UI/UX &amp; Creative</h4><p><i>Figma</i><i>Photoshop</i><i>Illustrator</i><i>Responsive Design</i><i>Product Interface Design</i></p></article>
+      <article class="skcard skcard--dark"><div class="skcard__top"><span class="skcard__n">08</span><span class="skcard__count">8 skills</span></div><h4>AI Engineering</h4><p><i>LLM API Integration</i><i>LLM Orchestration &amp; Routing</i><i>Prompt Engineering</i><i>MCP</i><i>RAG</i><i>Knowledge Bases</i><i>AI Chatbots</i><i>Agent Workflows</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">09</span><span class="skcard__count">12 skills</span></div><h4>AI Coding Assistants</h4><p><i>OpenAI Codex</i><i>ChatGPT</i><i>Cursor</i><i>GitHub Copilot</i><i>Hermes Agent</i><i>Cline</i><i>OpenCode</i><i>Qoder</i><i>Orchids</i><i>Flow</i><i>Huggiesfield.ai</i><i>Manus</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">10</span><span class="skcard__count">6 skills</span></div><h4>LLM Platforms</h4><p><i>OpenRouter</i><i>DeepSeek</i><i>Qwen</i><i>MiniMax</i><i>Google AI Studio</i><i>Hugging Face</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">11</span><span class="skcard__count">4 skills</span></div><h4>AI Testing</h4><p><i>Model Output Testing</i><i>Prompt &amp; Response Testing</i><i>API Integration Testing</i><i>Functional Testing &amp; Debugging</i></p></article>
+      <article class="skcard"><div class="skcard__top"><span class="skcard__n">12</span><span class="skcard__count">8 skills</span></div><h4>SEO &amp; Marketing</h4><p><i>Keyword Research</i><i>On-page SEO</i><i>Technical SEO</i><i>SEO Audits</i><i>Local SEO</i><i>Search Console</i><i>Google Analytics</i><i>PageSpeed Insights</i></p></article>
+    </div>
+    </div>
+    <div class="sk-car__bar">
+      <span class="sk-car__count"><b>01</b> / 12</span>
+      <div class="sk-car__progress"><i></i></div>
+      <div class="sk-car__nav"><button class="sk-car__btn" data-dir="-1" aria-label="Previous skills">←</button><button class="sk-car__btn" data-dir="1" aria-label="Next skills">→</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="helmets" id="projects">
+  <div class="proj__marq">
+    <h2 class="sr-only">Projects — Software Products</h2>
+    <div class="proj__meta"><p class="mini">PROJECTS — SOFTWARE PRODUCTS</p><p>Applications built around real business workflows — hotels, customers, teams, people and mobility.</p></div>
+    <div class="method__rows" aria-hidden="true">
+      <div class="method__row proj__row--a serif">Projects <i>→</i> Software Products <i>→</i> Projects <i>→</i> Software Products <i>→</i> Projects <i>→</i> Software Products <i>→</i> Projects <i>→</i> Software Products <i>→</i> </div>
+      <div class="method__row proj__row--b">YGR HOTEL MANAGEMENT · 7DIGIT CRM · INTERNAL MANAGEMENT · HRM APPLICATION · TAXI APP PROTOTYPE · YGR HOTEL MANAGEMENT · 7DIGIT CRM · INTERNAL MANAGEMENT · HRM APPLICATION · TAXI APP PROTOTYPE · YGR HOTEL MANAGEMENT · 7DIGIT CRM · INTERNAL MANAGEMENT · HRM APPLICATION · TAXI APP PROTOTYPE · </div>
+    </div>
+  </div>
+  <div class="proj__pin">
+    <div class="proj__bar"><span class="proj__count"><b>01</b> / 05</span><div class="proj__progress"><i></i></div><span class="proj__hint mini">SCROLL TO EXPLORE →</span></div>
+    <div class="proj__track">
+      <article class="pcard"><div class="pcard__in">
+        <span class="pcard__ghost" aria-hidden="true">HOTEL</span>
+        <div class="pcard__top"><span class="pcard__n">1</span><span class="pcard__go" aria-hidden="true">↗</span></div>
+        <div class="pcard__body"><p class="pcard__type">Hotel operations software</p><h3>YGR Hotel Management</h3><p class="pcard__d">Supports hotel workflows and day-to-day operations, digitising business processes.</p><p class="pcard__tags"><i>Operations</i><i>Workflows</i><i>Web App</i></p></div>
+      </div></article>
+      <article class="pcard"><div class="pcard__in">
+        <span class="pcard__ghost" aria-hidden="true">CRM</span>
+        <div class="pcard__top"><span class="pcard__n">2</span><span class="pcard__go" aria-hidden="true">↗</span></div>
+        <div class="pcard__body"><p class="pcard__type">Customer relationship management</p><h3>7Digit CRM</h3><p class="pcard__d">Organises customers, enquiries, leads, follow-ups and business relationships.</p><p class="pcard__tags"><i>Lead Tracking</i><i>Customer Lifecycle</i><i>CRM</i></p></div>
+      </div></article>
+      <article class="pcard"><div class="pcard__in">
+        <span class="pcard__ghost" aria-hidden="true">OPS</span>
+        <div class="pcard__top"><span class="pcard__n">3</span><span class="pcard__go" aria-hidden="true">↗</span></div>
+        <div class="pcard__body"><p class="pcard__type">Internal business management</p><h3>7Digit Internal Management</h3><p class="pcard__d">Centralises team and operational workflows with structured information and management visibility.</p><p class="pcard__tags"><i>Operations</i><i>Coordination</i><i>Dashboards</i></p></div>
+      </div></article>
+      <article class="pcard"><div class="pcard__in">
+        <span class="pcard__ghost" aria-hidden="true">HRM</span>
+        <div class="pcard__top"><span class="pcard__n">4</span><span class="pcard__go" aria-hidden="true">↗</span></div>
+        <div class="pcard__body"><p class="pcard__type">Human resource management</p><h3>HRM Application</h3><p class="pcard__d">Employee information, job roles, recruitment and HR administration workflows.</p><p class="pcard__tags"><i>HR</i><i>Recruitment</i><i>People Ops</i></p></div>
+      </div></article>
+      <article class="pcard pcard--lime"><div class="pcard__in">
+        <span class="pcard__ghost" aria-hidden="true">TAXI</span>
+        <div class="pcard__top"><span class="pcard__n">5</span><span class="pcard__go" aria-hidden="true">↗</span></div>
+        <div class="pcard__body"><p class="pcard__type">UI/UX design · Figma</p><h3>Taxi App — Wireframes &amp; Prototype</h3><p class="pcard__d">High-fidelity wireframes and interface flows for a taxi-booking app.</p><p class="pcard__tags"><i>User Journeys</i><i>Booking Flow</i><i>Prototype</i></p></div>
+      </div></article>
+      <a class="pcard pcard--end" href="#work"><div class="pcard__in"><span class="mini">NEXT UP</span><h3>See the live websites</h3><span class="pcard__go">↓</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIVE WEBSITES ============ -->
+<section class="work" id="work">
+  <svg class="topo topo--light" aria-hidden="true"></svg>
+  <div class="sec-head">
+    <h2><span class="split-chars">LIVE</span><span class="split-chars">WEBSITES</span><span class="serif split-chars">&amp; Experiences</span></h2>
+    <p class="sec-head__p">Websites included as portfolio references — the descriptions cover each site's purpose and experience, not ownership of the businesses.</p>
+  </div>
+  <div class="work__list">
+    <a class="wrow" href="https://7digit.in/" target="_blank" rel="noopener"><span class="wrow__n">01</span><span class="wrow__name">7Digit</span><span class="wrow__type">Digital solutions &amp; marketing agency</span><span class="wrow__go">↗</span></a>
+    <a class="wrow" href="https://www.thisaitech.com/" target="_blank" rel="noopener"><span class="wrow__n">02</span><span class="wrow__name">ThisAI Technologies</span><span class="wrow__type">Technology company website</span><span class="wrow__go">↗</span></a>
+    <a class="wrow" href="https://www.yarahmanbriyani.com/" target="_blank" rel="noopener"><span class="wrow__n">03</span><span class="wrow__name">Ya Rahman Biriyani</span><span class="wrow__type">Restaurant website &amp; online ordering</span><span class="wrow__go">↗</span></a>
+    <a class="wrow" href="https://msrcar.in/" target="_blank" rel="noopener"><span class="wrow__n">04</span><span class="wrow__name">MSR Cars</span><span class="wrow__type">Used-car inventory &amp; lead generation</span><span class="wrow__go">↗</span></a>
+    <a class="wrow" href="https://glofore.in/" target="_blank" rel="noopener"><span class="wrow__n">05</span><span class="wrow__name">Glofore</span><span class="wrow__type">Digital marketing agency website</span><span class="wrow__go">↗</span></a>
+    <a class="wrow" href="https://corner-bakery-portfolio.vercel.app/" target="_blank" rel="noopener"><span class="wrow__n">06</span><span class="wrow__name">Corner Bakery</span><span class="wrow__type">Bakery brand website</span><span class="wrow__go">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ EDUCATION & BUSINESS ============ -->
+<section class="partners" id="education">
+  <div class="partners__head">
+    <h2><span class="split-chars">MBA + BBA</span><span class="serif split-chars">&amp; Business</span></h2>
+    <p>My business education complements my technical work — how organisations operate, how customers decide, how teams work, and how software supports business goals.</p>
+  </div>
+  <svg class="collabs" viewBox="0 0 900 300" aria-hidden="true">
+    <text x="20" y="230" class="collabs__text">Business</text>
+  </svg>
+  <div class="edu">
+    <div class="edu__card"><p class="mini">MASTER OF BUSINESS ADMINISTRATION</p><h3>MBA <span class="serif">— Human Resource Management</span></h3><p>Mohamed Sathak Engineering College, Keelakarai</p><b>CGPA 7.8</b></div>
+    <div class="edu__card"><p class="mini">BACHELOR OF BUSINESS ADMINISTRATION</p><h3>BBA <span class="serif">2020 – 2023</span></h3><p>Syed Hameediah Arts and Science College, Kilakarai</p><b>CGPA 6.8</b></div>
+  </div>
+  <div class="logos marquee" data-dir="-1">
+    <div class="marquee__track">
+      <span>HR MANAGEMENT</span><span class="serif">Client &amp; Stakeholder</span><span>CRM</span><span class="serif"><em>Software Marketing</em></span><span>MARKET RESEARCH</span><span class="serif">Product Analysis</span><span>TEAM COORDINATION</span>
+      <span>HR MANAGEMENT</span><span class="serif">Client &amp; Stakeholder</span><span>CRM</span><span class="serif"><em>Software Marketing</em></span><span>MARKET RESEARCH</span><span class="serif">Product Analysis</span><span>TEAM COORDINATION</span>
+    </div>
+  </div>
+  <div class="soft">
+    <p class="mini">CORE SOFT SKILLS</p>
+    <p class="soft__list"><i>Communication &amp; active listening</i><i>Client relationships &amp; negotiation</i><i>Analytical problem-solving</i><i>Teamwork &amp; collaboration</i><i>Adaptability &amp; ownership</i><i>Time management &amp; prioritisation</i><i>Presentation skills</i></p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="socials" id="contact">
+  <div class="socials__icon">✺</div>
+  <h2><span class="split-chars">LET'S BUILD</span><span class="serif split-chars">Something Meaningful</span></h2>
+  <p class="serif socials__sub">SaaS platforms, AI-powered apps, business automation or modern websites — let's turn ideas into practical digital experiences.</p>
+  <div class="contact__grid">
+    <a class="ccard ccard--lime" href="mailto:mohammedseenimusharafm@gmail.com"><span class="ccard__head"><span class="ccard__ico ccard__ico--mail"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="mini">EMAIL</span></span><b class="ccard__email">mohammedseenimusharafm<wbr>@gmail.com</b><i>↗</i></a>
+    <a class="ccard" href="tel:+919092567609"><span class="ccard__head"><span class="ccard__ico ccard__ico--phone"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg></span><span class="mini">PHONE</span></span><b>+91 90925 67609</b><i>↗</i></a>
+    <a class="ccard" href="https://github.com/musharafthisai" target="_blank" rel="noopener"><span class="ccard__head"><span class="ccard__ico ccard__ico--github"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.26-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0112 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.38.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg></span><span class="mini">GITHUB</span></span><b>github.com/musharafthisai</b><i>↗</i></a>
+    <a class="ccard" href="https://www.linkedin.com/search/results/all/?keywords=Mohammed%20Seeni%20Musharaf" target="_blank" rel="noopener"><span class="ccard__head"><span class="ccard__ico ccard__ico--linkedin"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.94 8.5H3.56V20h3.38zM5.25 3a1.96 1.96 0 100 3.92 1.96 1.96 0 000-3.92zM20.44 13.4c0-3.1-.67-5.15-4.27-5.15-1.73 0-2.89.95-3.36 1.85h-.05V8.5H9.52V20h3.38v-5.69c0-1.5.28-2.95 2.14-2.95 1.83 0 1.86 1.71 1.86 3.05V20h3.54z"/></svg></span><span class="mini">LINKEDIN</span></span><b>M. Mohammed Seeni Musharaf</b><i>↗</i></a>
+    <a class="ccard" href="https://www.instagram.com/batsy_musharaf/" target="_blank" rel="noopener"><span class="ccard__head"><span class="ccard__ico ccard__ico--insta"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></span><span class="mini">INSTAGRAM</span></span><b>@batsy_musharaf</b><i>↗</i></a>
+    <a class="ccard ccard--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Keelakarai%2C%20Ramanathapuram%2C%20Tamil%20Nadu" target="_blank" rel="noopener"><span class="ccard__head"><span class="ccard__ico ccard__ico--pin"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg></span><span class="mini">LOCATION</span></span><b>Keelakarai, Ramanathapuram<small>Tamil Nadu, India</small></b><i>↗</i></a>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__panel">
+    <svg class="topo topo--dark" aria-hidden="true"></svg>
+    <svg class="signature" viewBox="0 0 200 80"><path d="M10 60 C30 10, 50 10, 45 50 S70 70, 80 30 C85 15, 95 15, 92 40 S110 60, 130 25 L150 55 M120 45 L190 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    <h2 class="footer__title">
+      <span class="ft-line"><span>BUILDING</span> <span class="serif lime">THE FUTURE</span></span>
+      <span class="ft-line"><span>WITH CODE</span> <span class="serif lime">&amp; AI.</span></span>
+    </h2>
+    <div class="footer__helmet"><img src="img/hoodie-clean.png?v=2" alt="Mohammed Seeni Musharaf" draggable="false"></div>
+    <div class="footer__col footer__col--l">
+      <p class="mini">PAGES</p><a href="#hero">HOME</a><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#projects">PROJECTS</a><a href="#contact" class="lime">CONTACT</a>
+    </div>
+    <div class="footer__col footer__col--r">
+      <p class="mini">FOLLOW ON</p><a href="https://github.com/musharafthisai" target="_blank" rel="noopener">GITHUB</a><a href="https://www.linkedin.com/search/results/all/?keywords=Mohammed%20Seeni%20Musharaf" target="_blank" rel="noopener">LINKEDIN</a><a href="https://www.instagram.com/batsy_musharaf/" target="_blank" rel="noopener">INSTAGRAM</a><a href="mailto:mohammedseenimusharafm@gmail.com">EMAIL</a>
+    </div>
+    <!-- tech marquee, sits behind the photo -->
+    <div class="footer__logos marquee" data-dir="-1" aria-hidden="true">
+      <div class="marquee__track">
+        <span>React</span><span class="serif">Next.js</span><span class="fl-mono">NODE.JS</span><span class="fl-wide">OpenAI</span><span class="serif"><em>WhatsApp API</em></span><span>Meta</span><span class="fl-mono">DOCKER</span><span class="fl-wide">Figma</span><span class="serif">Vercel</span><span>Firebase</span><span class="fl-mono">POSTGRESQL</span><span class="fl-wide">Hugging Face</span><span class="serif"><em>Huggiesfield.ai</em></span><span class="fl-mono">FLOW</span>
+        <span>React</span><span class="serif">Next.js</span><span class="fl-mono">NODE.JS</span><span class="fl-wide">OpenAI</span><span class="serif"><em>WhatsApp API</em></span><span>Meta</span><span class="fl-mono">DOCKER</span><span class="fl-wide">Figma</span><span class="serif">Vercel</span><span>Firebase</span><span class="fl-mono">POSTGRESQL</span><span class="fl-wide">Hugging Face</span><span class="serif"><em>Huggiesfield.ai</em></span><span class="fl-mono">FLOW</span>
+      </div>
+    </div>
+    <a href="https://wa.me/919092567609?text=Hi%20Musharaf%2C%20I%27d%20like%20to%20work%20with%20you." target="_blank" rel="noopener" class="btn-lime footer__cta">WORK WITH ME ↗</a>
+    <!-- lime "shoulders" cut into the panel's bottom corners -->
+    <div class="fsh fsh--l"><span>© 2026 Mohammed Seeni Musharaf. All rights reserved</span></div>
+    <div class="fsh fsh--r"><span>CODE · AI · BUSINESS THINKING</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="main.js?v=34"></script>
+</body>
+</html>

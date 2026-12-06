@@ -622,3 +622,21 @@ a.ccard:hover .ccard__ico{transform:rotate(-8deg) scale(1.08)}
   .socials h2 .serif{font-size:.72em}
 }
 @media (max-width:640px){.wrow__name{font-size:clamp(19px,5.7vw,28px);white-space:nowrap;line-height:1.2}}
+
+/* footer: legal links as small dot buttons */
+.dotbtn{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px 6px 8px;border-radius:99px;border:1px solid currentColor;line-height:1;white-space:nowrap;transition:background .3s,color .3s}
+.dotbtn::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none;transition:transform .3s}
+.dotbtn:hover{background:var(--ink);color:var(--lime)}
+.dotbtn:hover::before{transform:scale(1.5)}
+.fsh__legal{display:flex;gap:8px;align-items:center}
+.fsh__legal--m{display:none}
+@media (max-width:820px){
+  .fsh--l{flex-direction:column;align-items:flex-start;justify-content:center;gap:5px}
+  .fsh__legal--m{display:flex;gap:6px}
+}
+@media (max-width:640px){
+  .footer__panel{--sh:62px}
+  .fsh--l{width:62%;padding:0 10px}
+  .fsh__legal--m .dotbtn{font-size:8px;padding:4px 7px 4px 6px;gap:4px;letter-spacing:.04em}
+  .fsh__legal--m .dotbtn::before{width:5px;height:5px}
+}
